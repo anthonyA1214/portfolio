@@ -38,7 +38,7 @@
   "catalog": {
     "@tailwindcss/postcss": "^4",
     "@tailwindcss/vite": "^4",
-    "@types/node": "25.9.2",
+    "@types/node": "25.9.13",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "class-variance-authority": "0.7.1",
