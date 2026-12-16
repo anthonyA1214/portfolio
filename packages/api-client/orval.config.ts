@@ -14,6 +14,7 @@ export default defineConfig({
           name: "customInstance",
         },
       },
+      formatter: "prettier",
     },
     input: {
       target: "../../apps/api/openapi.json",
@@ -32,6 +33,7 @@ export default defineConfig({
           name: "customFetch",
         },
       },
+      formatter: "prettier",
     },
     input: {
       target: "../../apps/api/openapi.json",
@@ -43,6 +45,7 @@ export default defineConfig({
       target: "./src/endpoints",
       client: "zod",
       fileExtension: ".zod.ts",
+      formatter: "prettier",
     },
     input: {
       target: "../../apps/api/openapi.json",
