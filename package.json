@@ -2,8 +2,8 @@
   "name": "portfolio",
   "version": "0.0.1",
   "devDependencies": {
-    "@commitlint/cli": "21.3.0",
-    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/cli": "21.4.0",
+    "@commitlint/config-conventional": "21.4.0",
     "@workspace/eslint-config": "workspace:*",
     "@workspace/typescript-config": "workspace:*",
     "eslint": "catalog:",
